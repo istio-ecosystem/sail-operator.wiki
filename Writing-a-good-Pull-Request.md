@@ -1,1 +1,0 @@
-You can refer to the istio wiki page about writing a good PR https://github.com/istio/istio/wiki/Writing-Good-Pull-Requests
